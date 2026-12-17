@@ -11,11 +11,15 @@ import PageAssistenciaFamiliar from "../pages/Comunicação/Programas/PAF";
 import PageGaleria from "../pages/Comunicação/Galeria";
 import GaleriaContent from "../pages/Comunicação/Galeria/GaleriaContent";
 import PageDoacaoInstitucional from "../pages/Transparencia/Doacao";
+import Contato from "../pages/Contato";
+import TermosDeUso from "../pages/TermosDeUso";
 
 function Routes() {
   return (
     <RouterRoutes>
       <Route path="/" element={<Home />} />
+      <Route path="/contato" element={<Contato />} />
+      <Route path="/termos-de-uso" element={<TermosDeUso />} />
       <Route
         path="/transparencia/prestacao-de-contas"
         element={<PageTransparencia />}

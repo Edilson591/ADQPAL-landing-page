@@ -17,6 +17,7 @@ try {
     const seo = getSeo(path);
     if (!seo || url.origin !== "https://adqpal.org" || seo.url !== url.href) throw new Error(`Rota inválida no sitemap: ${url.href}`);
     const { html, styles } = render(path);
+    if ((html.match(/<h1\b/g) || []).length !== 1) throw new Error(`A rota ${path} deve conter exatamente um H1.`);
     const output = template
       .replace(/<title>.*?<\/title>/, `<title>${escapeHtml(seo.title)}</title>`)
       .replace(/<meta name="description"[^>]*\/>/, `<meta name="description" content="${escapeHtml(seo.description)}" />`)

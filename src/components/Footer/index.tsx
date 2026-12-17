@@ -2,24 +2,9 @@ import * as S from "./styles";
 import { Mail, Phone } from "lucide-react";
 import { FaWhatsapp, FaInstagram } from "react-icons/fa";
 import { Container } from "../../styles";
-import {useLocation} from "react-router"
-import { useEffect, useRef } from "react";
-
-// import fotoFooter from "../../../public/logo-adqpal.png";
+import { Link } from "react-router-dom";
 
 function Footer() {
-const location = useLocation()
-const iFrameRef = useRef<HTMLIFrameElement>(null)
-
-useEffect(() => { 
-  if(iFrameRef.current) {
-    const time = new Date().getTime();
-    iFrameRef.current.src = `https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3931.806031424251!2d-36.098003999999996!3d-9.782473999999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x706a7dcf055f76f%3A0x74975c25f996b690!2sPra%C3%A7a%20Dr.%20Jos%C3%A9%20In%C3%A1cio%2C%20173%20-%20Centro%2C%20S%C3%A3o%20Miguel%20dos%20Campos%20-%20AL%2C%2057240-000!5e0!3m2!1spt-BR!2sbr!4v1735313304055!5m2!1spt-BR!2sbr&timestamp=${time}`
-  }
-
-
-},[location])
-
   return (
     <S.FooterContainer className="footer">
       <Container>
@@ -108,8 +93,7 @@ useEffect(() => {
               Praça Dr José Inácio 173, São Miguel dos Campos - AL 57241-234
             </p>
             <S.MapIframe
-              ref={iFrameRef}
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3931.806031424251!2d-36.098003999999996!3d-9.782473999999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x706a7dcf055f76f%3A0x74975c25f996b690!2sPra%C3%A7a%20Dr.%20Jos%C3%A9%20In%C3%A1cio%2C%20173%20-%20Centro%2C%20S%C3%A3o%20Miguel%20dos%20Campos%20-%20AL%2C%2057240-000!5e0!3m2!1spt-BR!2sbr!4v1735313304055!5m2!1spt-BR!2sbr"
+              src="https://maps.google.com/maps?q=-9.782474%2C-36.098004&z=16&output=embed"
               loading="lazy"
               title="Localização no mapa"
               aria-label="Mapa de localização da nossa instituição"
@@ -117,6 +101,12 @@ useEffect(() => {
             />
           </S.FooterSection>
         </S.FooterGrid>
+
+        <S.FooterNav aria-label="Links institucionais">
+          <Link to="/institucional/quemsomos">Quem Somos</Link>
+          <Link to="/contato">Contato</Link>
+          <Link to="/termos-de-uso">Termos de Uso</Link>
+        </S.FooterNav>
 
         <S.Copyright className="footer__copyright">
           © 2024 ADQPAL. Todos os direitos reservados.

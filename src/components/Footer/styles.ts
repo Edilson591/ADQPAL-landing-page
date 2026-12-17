@@ -113,13 +113,31 @@ export const MapIframe = styled.iframe`
   margin: 0 auto;
 
   @media (max-width: 768px) {
-    width: 90%;
+    width: 100%;
     height: 300px;
+  }
+
+  @media (max-width: 480px) {
+    height: 220px;
+  }
+`;
+
+export const FooterNav = styled.nav`
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem 1.5rem;
+  margin-top: 2rem;
+
+  a {
+    color: ${({ theme }) => theme.colors.primary};
+    font-size: 0.875rem;
+    text-decoration: underline;
   }
 `;
 
 export const Copyright = styled.div`
-  margin-top: 2rem;
+  margin-top: 1rem;
   font-size: 0.6rem;
   color: ${({ theme }) => theme.colors.primary};
 

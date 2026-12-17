@@ -12,6 +12,16 @@ const pages: Record<
     description:
       "Conheça a ADQPAL, associação de São Miguel dos Campos dedicada ao apoio a pessoas com dependência química e doenças psiquiátricas e suas famílias.",
   },
+  "/contato": {
+    path: "/contato",
+    title: "Contato | ADQPAL",
+    description: "Entre em contato com a ADQPAL em São Miguel dos Campos: endereço, telefone, WhatsApp, e-mail e horário de atendimento.",
+  },
+  "/termos-de-uso": {
+    path: "/termos-de-uso",
+    title: "Termos de uso | ADQPAL",
+    description: "Conheça a proposta de termos de uso do site da ADQPAL, sujeita à aprovação da associação.",
+  },
   "/institucional/quemsomos": {
     path: "/institucional/quemsomos",
     title: "Quem somos | ADQPAL",
