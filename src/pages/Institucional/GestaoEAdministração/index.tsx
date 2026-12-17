@@ -3,7 +3,7 @@ import { ContainerPrincipal } from "../../../sections/MainContainer/styles";
 import imgGestao from "../../../assets/imagens backgroundSections/foto-logo-gestao.webp";
 import Hero from "../../../components/Hero";
 import SectionHeaders from "../../../sections/MainHeader";
-import { diretoriaExecutivaData } from "../../../data/diretoriaExecutivaData";
+import { diretoriaExecutivaData, diretoriaFiscalData } from "../../../data/diretoriaExecutivaData";
 
 function PageDiretoria() {
   return (
@@ -41,9 +41,9 @@ function PageDiretoria() {
               </S.TableRow>
             </S.TableHeader>
             <tbody>
-              {diretoriaExecutivaData.map((director, index) => (
+              {diretoriaFiscalData.map((conselho, index) => (
                 <S.TableRow key={index}>
-                  <S.TableCell>{director.name}</S.TableCell>
+                  <S.TableCell>{conselho.name}</S.TableCell>
                 </S.TableRow>
               ))}
             </tbody>

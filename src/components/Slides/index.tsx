@@ -4,22 +4,20 @@ import {
   Scrollbar,
   A11y,
   Autoplay,
-  EffectCube,
+  EffectFade,
 } from "swiper/modules";
 import * as S from "./styles";
 import { useEffect, useRef, useState } from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
-import { register } from "swiper/element";
 import { useScroll } from "../../context/contextScroll/useScroll";
-import { slideData } from "../../data/slideData";
+import { slideData } from "../../assets/imagens slide/slideData";
 
 // Import Swiper styles
-register();
 import "swiper/css";
 import "swiper/css/navigation";
 import "swiper/css/pagination";
 import "swiper/css/scrollbar";
-import "swiper/css/effect-cube";
+import "swiper/css/effect-fade";
 import { Link } from "react-router-dom";
 
 function ContainerCarrossel() {
@@ -49,16 +47,12 @@ function ContainerCarrossel() {
           Scrollbar,
           A11y,
           Autoplay,
-          EffectCube,
+          EffectFade,
         ]}
-        effect="cube"
-        cubeEffect={{
-          shadow: true,
-          slideShadows: true,
-          shadowOffset: 20,
-          shadowScale: 0.94,
-        }}
-        spaceBetween={50}
+        effect="fade"
+        fadeEffect={{ crossFade: true }}
+        speed={700}
+        spaceBetween={0}
         slidesPerView={1}
         navigation
         pagination={{ clickable: true }}
@@ -66,22 +60,29 @@ function ContainerCarrossel() {
         autoplay={{
           delay: autoplayDelay,
           disableOnInteraction: false,
+          pauseOnMouseEnter: true,
         }}
         onSlideChange={() => resetProgress()}
       >
         {slideData.map((item) => (
           <SwiperSlide key={item.id}>
             <Link to={item.link || "#"}>
-              <picture>
-                <source srcSet={item.imageLarge} media="(min-width: 1200px)" />
-                <source srcSet={item.imagemMedium} media="(min-width: 768px)" />
-                <S.SlideImage
-                  src={item.imagemMedium}
-                  alt={item.title}
-                  loading="lazy"
-                  className="slide-item"
-                />
-              </picture>
+              <S.SlideMedia
+                $backgroundImage={item.imageLarge}
+                $contain={item.contain}
+              >
+                <picture>
+                  <source srcSet={item.imageLarge} media="(min-width: 1200px)" />
+                  <source srcSet={item.imagemMedium} media="(min-width: 768px)" />
+                  <S.SlideImage
+                    src={item.imagemSmall || item.imagemMedium}
+                    alt={item.title}
+                    loading="lazy"
+                    className="slide-item"
+                    $contain={item.contain}
+                  />
+                </picture>
+              </S.SlideMedia>
             </Link>
           </SwiperSlide>
         ))}

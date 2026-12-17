@@ -1,7 +1,7 @@
 export const dataDocumentosInstitucionais = [
   {
     title: "Alvará de funcionamento 2024",
-    link: "/files/Alvará de Funcionamento ADQPAL.pdf",
+    link: "/files/Alvará de Funcionamento.pdf",
   },
   {
     title: "Alvará sanitário 2024/2025",
@@ -12,7 +12,7 @@ export const dataDocumentosInstitucionais = [
     link: "/files/Declaração de Funcionamento regular do Poder Legislativo.pdf",
   },
   {
-    title: "Termo de titularidade de certificado cigital",
+    title: "Termo de titularidade de certificado digital",
     link: "/files/Termo de titularidade de Certificado Digital.pdf",
   },
   {
@@ -45,7 +45,7 @@ export const dataDocumentosInstitucionais = [
   },
   {
     title: "Declaração do gestor municipal de saúde",
-    link: "/files/Anexo III_Declaração.pdf",
+    link: "/files/Declaração associação.pdf",
   },
   {
     title: "Carta de recomendação Dr.Aman Lima Rocha Caldas",
@@ -56,8 +56,8 @@ export const dataDocumentosInstitucionais = [
     link: "/files/Certidão.pdf",
   },
   {
-    title: "Declaração associação",
-    link: "/files/Declaração associação.pdf",
+    title: "Declaração do gestor municipal da assistência social",
+    link: "/files/Anexo III_Declaração.pdf",
   },
   {
     title: "Ata eleição ADQPAL dezembro 2024",

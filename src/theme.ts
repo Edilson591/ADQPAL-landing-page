@@ -1,8 +1,10 @@
+import { DefaultTheme } from "styled-components";
+
 // theme.ts
-export const theme = {
+export const theme : DefaultTheme = {
   colors: {
     background: "#ECF6EE",
-    primary: "#E5E5E5",
+    primary: "#F9F9F9",
     secondary: "#84B622",
     textPrimary: "#000000",
     textDescription: "#333",
@@ -27,3 +29,6 @@ export const theme = {
     xl: "1440px",
   },
 };
+
+
+export type ThemeType = typeof theme;

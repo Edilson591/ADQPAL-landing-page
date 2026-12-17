@@ -9,7 +9,7 @@ import SectionPrincipios from "../../../sections/SectionPrincipios";
 function PageOQueFazemos() {
   return (
     <>
-      <Hero image={HeroOqueFazemos} descriptionHero="foto ilustrativa do o que fazemos" />
+      <Hero image={HeroOqueFazemos} descriptionHero="foto ilustrativa do o que fazemos" objectFit="fill"/>
       <ContainerPrincipal>
         <Container>
           <S.ContainerContent>

@@ -1,0 +1,13 @@
+import { jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
+import MainContainer from "../../../../sections/MainContainer";
+import SectionHeaders from "../../../../sections/MainHeader";
+import * as S from "./styles";
+import { Container } from "../../../../styles";
+import EspecilidadesProgramas from "../../../../sections/SectionEspecialidadesProgramas";
+// import CardHover from "../../../../components/CardHover";
+// import fotoContact from "../../../../assets/imagens backgroundSections/Documento Escaneado_page-0002.jpg"
+// import SectionPrincipios from "../../../../sections/SectionPrincipios";
+function PageAssistenciaFamiliar() {
+    return (_jsxs(MainContainer, { children: [_jsx(SectionHeaders, { title: "Plano de Assist\u00EAncia Familiar (PAF)", subtitle: "Assist\u00EAncia aos trabalhadores, seus representados e/ou dependentes." }), _jsx(Container, { children: _jsxs(S.ContainerContent, { children: [_jsx(S.SectionDescription, { children: _jsxs(S.ContainerDescription, { children: [_jsxs("p", { children: [_jsx("strong", { children: "A Federa\u00E7\u00E3o dos Trabalhadores em Estabelecimentos de Servi\u00E7os de Sa\u00FAde do Nordeste (FETESSNE)" }), ", representada por ", _jsx("strong", { children: "M\u00E1rio Jorge dos Santos Filho" }), ", e a ", _jsx("strong", { children: "ADQPAL" }), " (Associa\u00E7\u00E3o dos Dependentes Qu\u00EDmicos e Portadores de Doen\u00E7as Psiqui\u00E1tricas de S\u00E3o Miguel dos Campos), firmam o", " ", _jsx("strong", { children: "Conv\u00EAnio de Ades\u00E3o ao Plano de Assist\u00EAncia Familiar - PAF" }), ", com o objetivo de oferecer assist\u00EAncia \u00E0 sa\u00FAde aos trabalhadores e dependentes dos representados."] }), _jsxs("p", { children: ["O ", _jsx("strong", { children: "Plano de Assist\u00EAncia Familiar (PAF)" }), " foi criado com a miss\u00E3o de proporcionar cuidados m\u00E9dicos, odontol\u00F3gicos e hospitalares aos trabalhadores da \u00E1rea da sa\u00FAde e seus familiares. Este plano oferece acesso a uma rede de servi\u00E7os de sa\u00FAde qualificados e de confian\u00E7a, garantindo que todos os participantes tenham o suporte necess\u00E1rio para lidar com quest\u00F5es relacionadas \u00E0 sa\u00FAde e bem-estar."] }), _jsx("p", { children: "A ades\u00E3o ao PAF \u00E9 uma forma de prote\u00E7\u00E3o e apoio \u00E0s fam\u00EDlias, uma vez que assegura atendimento especializado e acesso r\u00E1pido a tratamentos m\u00E9dicos. Este plano foi desenvolvido para atender \u00E0s necessidades espec\u00EDficas dos trabalhadores em servi\u00E7os de sa\u00FAde, considerando as particularidades dessa categoria profissional." })] }) }), _jsx(EspecilidadesProgramas, {})] }) })] }));
+}
+export default PageAssistenciaFamiliar;

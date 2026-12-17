@@ -31,8 +31,12 @@ function SectionDoacaoAndVoluntario() {
             <div className="section-doacao-voluntario__content-description-button">
               {/* <S.Button>Doe Agora e Transforme Vidas!</S.Button>
               <S.Button>Seja um Voluntario</S.Button> */}
-              <ButtonLink name="Seja um Voluntario" aria-label="Seja um Voluntario" href="#"/>
-              <ButtonLink name="Doe Agora e Tranforme Vidas!" aria-label="Doe Agora" href="#"/>
+              {/* <ButtonLink className="text-description" name="Seja um Voluntario" aria-label="Seja um Voluntario" href="#" /> */}
+              <ButtonLink className="text-description" name="Doe Agora e Tranforme Vidas!" aria-label="Doe Agora" href="/institucional/doacao" />
+              {/* <span className="text-description" aria-label="Seja um Voluntario">Seja um Voluntario</span>
+              <span className="text-description" aria-label="Seja um Voluntario">Doe Agora e Tranforme Vidas!</span> */}
+              {/* <ButtonLink name="Seja um Voluntario" aria-label="Seja um Voluntario" href="#" />
+              <ButtonLink name="Doe Agora e Tranforme Vidas!" aria-label="Doe Agora" href="#"/> */}
             </div>
           </div>
         </S.SectionContent>

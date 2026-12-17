@@ -1,11 +1,11 @@
 import SectionHeaders from "../../MainHeader";
 import * as S from "./styles";
-import logoAgibem from "../../../assets/imagens parceiros/logo-agibem.jpeg";
-import logoLabClin from "../../../assets/imagens parceiros/logo-labclin.jpeg";
-import logoSantaCasa from "../../../assets/imagens parceiros/logo-santacasa.png";
-import logoDiag from "../../../assets/imagens parceiros/logo-diag.jpeg";
-import logoSateal from "../../../assets/imagens parceiros/logo-sateal.jpg"
-import logoNaedjaMelo from "../../../assets/imagens parceiros/logo-naedja-melo.jpeg"
+import logoAgibem from "../../../assets/imagens parceiros/logo-agibem.webp";
+import logoLabClin from "../../../assets/imagens parceiros/logo-labclin.webp";
+import logoSantaCasa from "../../../assets/imagens parceiros/logo-santacasa.webp";
+import logoDiag from "../../../assets/imagens parceiros/logo-diag.webp";
+import logoSateal from "../../../assets/imagens parceiros/logo-sateal.webp"
+import logoNaedjaMelo from "../../../assets/imagens parceiros/logo-naedja-melo.webp"
 
 function SectionParceiros() {
   return (
@@ -88,7 +88,7 @@ function SectionParceiros() {
           </S.Slide>
           <S.Slide role="listitem" aria-label="Parceiro Naeja Melo">
             <S.LinkSlide
-              href="https://instagram.com/satealsindicato"
+              href="https://www.instagram.com/nah_mellllo"
               target="reg"
               rel="noopener noreferrer"
               aria-label="Visite o instragram da Naeja Melo"

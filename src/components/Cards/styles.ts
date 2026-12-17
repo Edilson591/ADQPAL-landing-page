@@ -15,7 +15,7 @@ export const CardContainer = styled(Card)`
   max-width: 380px;
   margin: 0 auto;
   box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.5);
-  background-color:${({theme}) => theme.colors.textSecondary}50 !important;
+  background-color:${({theme}) => theme.colors.textSecondary}90 !important;
   transition: all 0.5s ease;
   &:hover {
     transform: scale(1.05);

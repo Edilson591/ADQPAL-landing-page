@@ -10,10 +10,10 @@ import EspecilidadesProgramas from "../../../../sections/SectionEspecialidadesPr
 function PageAssistenciaFamiliar() {
   return (
     <MainContainer>
-        <SectionHeaders
-          title="Plano de Assistência Familiar (PAF)"
-          subtitle="Assistência aos trabalhadores, seus representados e/ou dependentes."
-        />
+      <SectionHeaders
+        title="Plano de Assistência Familiar (PAF)"
+        subtitle="Assistência aos trabalhadores, seus representados e/ou dependentes."
+      />
       <Container>
         <S.ContainerContent>
           <S.SectionDescription>
@@ -26,8 +26,7 @@ function PageAssistenciaFamiliar() {
                 , representada por <strong>Mário Jorge dos Santos Filho</strong>
                 , e a <strong>ADQPAL</strong> (Associação dos Dependentes
                 Químicos e Portadores de Doenças Psiquiátricas de São Miguel dos
-                Campos), representada por <strong>Naedja Silva Melo</strong>,
-                firmam o{" "}
+                Campos), firmam o{" "}
                 <strong>
                   Convênio de Adesão ao Plano de Assistência Familiar - PAF
                 </strong>
@@ -53,7 +52,6 @@ function PageAssistenciaFamiliar() {
             </S.ContainerDescription>
           </S.SectionDescription>
           <EspecilidadesProgramas />
-
         </S.ContainerContent>
       </Container>
     </MainContainer>

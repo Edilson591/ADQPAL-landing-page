@@ -1,0 +1,10 @@
+import { jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
+import { StrictMode } from "react";
+import { createRoot } from "react-dom/client";
+import App from "./App";
+import { BrowserRouter } from "react-router-dom";
+import { GlobalStyle } from "./styles";
+import { ThemeProvider } from "styled-components";
+import { theme } from "./theme";
+import { ScrollProvider } from "./context/contextScroll/ScrollContext";
+createRoot(document.getElementById("root")).render(_jsx(StrictMode, { children: _jsx(ScrollProvider, { children: _jsx(ThemeProvider, { theme: theme, children: _jsxs(BrowserRouter, { children: [_jsx(GlobalStyle, {}), _jsx(App, {})] }) }) }) }));

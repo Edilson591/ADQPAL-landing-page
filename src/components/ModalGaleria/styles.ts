@@ -12,8 +12,10 @@ export const GalleryContainer = styled.div`
 
 export const Thumbnail = styled.img`
   width: 100%;
-  height: auto;
+  height: 200px;
+  overflow: hidden;
   border-radius: 8px;
+  object-fit: cover;
   cursor: pointer;
   transition: transform 0.2s;
 
@@ -22,8 +24,8 @@ export const Thumbnail = styled.img`
   }
 `;
 
-export const ModalOverlay = styled.div<{ isVisible: boolean }>`
-  display: ${({ isVisible }) => (isVisible ? "flex" : "none")};
+export const ModalOverlay = styled.div<{ $isVisible: boolean }>`
+  display: ${({ $isVisible }) => ($isVisible ? "flex" : "none")};
   position: fixed;
   top: 0;
   left: 0;
@@ -37,13 +39,14 @@ export const ModalOverlay = styled.div<{ isVisible: boolean }>`
 
 export const ModalContent = styled.div`
   width: 90%;
-  padding: 20px;
   border-radius: 8px;
-  position: relative;
   text-align: center;
   max-width: 700px;
-  /* width: 100%; */
   animation: fadeIn 0.3s ease-out;
+
+  @media (max-width: ${({ theme }) => theme.breakpoints.sm}) {
+    position: relative;
+  }
 
   @keyframes fadeIn {
     from {
@@ -63,8 +66,9 @@ export const CloseButton = styled.button`
   right: 25px;
   background: none;
   border: none;
-  font-size: 40px;
+  font-size: 50px;
   cursor: pointer;
+  z-index: 99999999;
 `;
 
 export const Image = styled.img`
@@ -80,8 +84,8 @@ export const NavigationButton = styled.button`
   color: white;
   border: none;
   border-radius: 50%;
-  width: 60px;
-  height: 60px;
+  width: 70px;
+  height: 70px;
   font-size: 20px;
   cursor: pointer;
 
@@ -91,21 +95,52 @@ export const NavigationButton = styled.button`
 `;
 
 export const PrevButton = styled(NavigationButton)`
-  left: 30px;
-  opacity: 0.1;
+  left: 5px;
+  opacity: 0.5;
   transition: all 0.5s ease-in-out;
 
-  &:hover {
-    opacity: 1;
+  @media (max-width: ${({ theme }) => theme.breakpoints.sm}) {
+    left: 25px;
   }
+
 `;
 
 export const NextButton = styled(NavigationButton)`
-  right: 30px;
-  opacity: 0.1;
+  right: 5px;
+  opacity: 0.5;
   transition: all 0.5s ease-in-out;
 
+  @media (max-width: ${({ theme }) => theme.breakpoints.sm}) {
+    right: 25px;
+  }
+`;
+export const ContainerButton = styled.div`
+  padding: 4rem 2rem;
+`
+
+export const ButtonMore = styled.button`
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 6px;
+  font-weight: 600;
+  font-size: ${({ theme }) => theme.sizes.small};
+  line-height: 1.75;
+  color: ${({ theme }) => theme.colors.textPrimary};
+  background-color: ${({ theme }) => theme.colors.primary};
+  cursor: pointer;
+  max-width: 250px;
+  border-radius: 4px;
+  margin: 0 auto;
+  
+  text-transform: uppercase;
+  width: 100%;
+  transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms,
+    box-shadow 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms,
+    border-color 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms,
+    color 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
   &:hover {
-    opacity: 1;
+    color: ${({ theme }) => theme.colors.primary};
+    background-color: ${({ theme }) => theme.colors.textSecondary};
   }
 `;

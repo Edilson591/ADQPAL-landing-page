@@ -17,6 +17,7 @@ export const ButtonLink = styled.a`
   background-color: ${({ theme }) => theme.colors.primary};
   cursor: pointer;
   min-width: 60px;
+  gap: .5rem;
   border-radius: 4px;
   text-transform: uppercase;
   width: 100%;

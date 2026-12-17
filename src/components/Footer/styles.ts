@@ -25,8 +25,8 @@ export const FooterSection = styled.div`
     color: ${({ theme }) => theme.colors.primary};
 
     @media (max-width: 768px) {
-    font-size: ${({theme}) => theme.sizes.small};
-  }
+      font-size: ${({ theme }) => theme.sizes.small};
+    }
   }
   .footer__title {
     font-size: 1.25rem;
@@ -38,9 +38,9 @@ export const FooterSection = styled.div`
 export const ContactsContainer = styled.div`
   margin-bottom: 2rem;
   .footer-contact__list {
-    &-item {
+    .footer-contact__list-item {
       .footer-contact__link {
-        display: flex;
+        display: inline-flex;
         align-items: center;
         gap: 1rem;
         font-size: 0.875rem;
@@ -78,7 +78,7 @@ export const ContactsContainer = styled.div`
 
 export const AttendanceContainer = styled.div`
   .attendance-title {
-    font-size: ${({theme}) => theme.sizes.large};
+    font-size: ${({ theme }) => theme.sizes.large};
     font-weight: 600;
     margin-bottom: 1rem;
   }
@@ -112,7 +112,6 @@ export const MapIframe = styled.iframe`
   display: block;
   margin: 0 auto;
 
-
   @media (max-width: 768px) {
     width: 90%;
     height: 300px;
@@ -125,6 +124,5 @@ export const Copyright = styled.div`
   color: ${({ theme }) => theme.colors.primary};
 
   @media (max-width: 768px) {
-    
   }
 `;

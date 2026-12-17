@@ -16,6 +16,7 @@ export const subMenuData: MenuItem[] = [
       { label: "Quem Somos", link: "institucional/quemsomos" },
       { label: "O que Fazemos", link: "institucional/oquefazemos" },
       { label: "Gestão e Administração", link: "institucional/gestaoeadministracao" },
+      { label: "Seja um Doador", link: "institucional/doacao" },
     ],
   },
   {

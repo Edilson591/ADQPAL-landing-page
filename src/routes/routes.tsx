@@ -10,6 +10,7 @@ import PageProgramas from "../pages/Comunicação/Programas";
 import PageAssistenciaFamiliar from "../pages/Comunicação/Programas/PAF";
 import PageGaleria from "../pages/Comunicação/Galeria";
 import GaleriaContent from "../pages/Comunicação/Galeria/GaleriaContent";
+import PageDoacaoInstitucional from "../pages/Transparencia/Doacao";
 
 function Routes() {
   return (
@@ -22,6 +23,10 @@ function Routes() {
       <Route
         path="/transparencia/documentos-institucionais"
         element={<PageDocumentosInstituicao />}
+      />
+      <Route
+        path="/institucional/doacao"
+        element={<PageDoacaoInstitucional />}
       />
       <Route path="/institucional/quemsomos" element={<PageQuemSomos />} />
       <Route path="/institucional/oquefazemos" element={<PageOQueFazemos />} />

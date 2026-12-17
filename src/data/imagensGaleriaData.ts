@@ -1,28 +1,35 @@
 // imagens ação aedes
-import foto1aedes from "../assets/imagens galeria/imagens ação aedes/20151223_090937.jpg"
-import foto2aedes from "../assets/imagens galeria/imagens ação aedes/20151223_091040.jpg"
-import foto3aedes from "../assets/imagens galeria/imagens ação aedes/20151223_092941.jpg"
-import foto4aedes from "../assets/imagens galeria/imagens ação aedes/20151223_093418.jpg"
-import foto5aedes from "../assets/imagens galeria/imagens ação aedes/20151223_094456.jpg"
-import foto6aedes from "../assets/imagens galeria/imagens ação aedes/20151223_094530.jpg"
-import foto7aedes from "../assets/imagens galeria/imagens ação aedes/20151223_095328.jpg"
-import foto8aedes from "../assets/imagens galeria/imagens ação aedes/20151223_095413.jpg"
-import foto9aedes from "../assets/imagens galeria/imagens ação aedes/20151223_095739.jpg"
-import foto10aedes from "../assets/imagens galeria/imagens ação aedes/20151223_100117.jpg"
+import foto1aedes from "../assets/imagens galeria/imagens ação aedes/foto-galeria-aedes1.webp"
+import foto2aedes from "../assets/imagens galeria/imagens ação aedes/foto-galeria-aedes2.webp"
+import foto3aedes from "../assets/imagens galeria/imagens ação aedes/foto-galeria-aedes3.webp"
+import foto4aedes from "../assets/imagens galeria/imagens ação aedes/foto-galeria-aedes4.webp"
+import foto5aedes from "../assets/imagens galeria/imagens ação aedes/foto-galeria-aedes5.webp"
+import foto6aedes from "../assets/imagens galeria/imagens ação aedes/foto-galeria-aedes6.webp"
+import foto7aedes from "../assets/imagens galeria/imagens ação aedes/foto-galeria-aedes7.webp"
+import foto8aedes from "../assets/imagens galeria/imagens ação aedes/foto-galeria-aedes8.webp"
+import foto9aedes from "../assets/imagens galeria/imagens ação aedes/foto-galeria-aedes9.webp"
+
 
 // imagens ação entraga de marmita 
-import foto1entrega from "../assets/imagens galeria/imagens ação entrega de comida/imagemEntrega1 (1).webp"
-import foto2entrega from "../assets/imagens galeria/imagens ação entrega de comida/imagemEntrega1 (2).webp"
-import foto3entrega from "../assets/imagens galeria/imagens ação entrega de comida/imagemEntrega1 (3).webp"
-import foto4entrega from "../assets/imagens galeria/imagens ação entrega de comida/imagemEntrega1-_4_.webp"
-import foto5entrega from "../assets/imagens galeria/imagens ação entrega de comida/imagemEntrega1-_5_.webp"
-import foto6entrega from "../assets/imagens galeria/imagens ação entrega de comida/imagemEntrega1-_6_.webp"
-import foto7entrega from "../assets/imagens galeria/imagens ação entrega de comida/imagemEntrega1-_7_.webp"
-import foto8entrega from "../assets/imagens galeria/imagens ação entrega de comida/imagemEntrega1-_8_.webp"
-import foto9entrega from "../assets/imagens galeria/imagens ação entrega de comida/imagemEntrega1-_9_.webp"
-import foto10entrega from "../assets/imagens galeria/imagens ação entrega de comida/imagemEntrega1-_10_.webp"
-import foto11entrega from "../assets/imagens galeria/imagens ação entrega de comida/imagemEntrega1-_11_.webp"
-import foto12entrega from "../assets/imagens galeria/imagens ação entrega de comida/imagemEntrega1-_12__1.webp"
+import foto1entrega from "../assets/imagens galeria/imagens ação entrega de comida/foto-galeria-entrega-alimentos1.webp"
+import foto2entrega from "../assets/imagens galeria/imagens ação entrega de comida/foto-galeria-entrega-alimentos2.webp"
+import foto3entrega from "../assets/imagens galeria/imagens ação entrega de comida/foto-galeria-entrega-alimentos3.webp"
+import foto4entrega from "../assets/imagens galeria/imagens ação entrega de comida/foto-galeria-entrega-alimentos4.webp"
+import foto5entrega from "../assets/imagens galeria/imagens ação entrega de comida/foto-galeria-entrega-alimentos5.webp"
+import foto6entrega from "../assets/imagens galeria/imagens ação entrega de comida/foto-galeria-entrega-alimentos6.webp"
+import foto7entrega from "../assets/imagens galeria/imagens ação entrega de comida/foto-galeria-entrega-alimentos7.webp"
+import foto8entrega from "../assets/imagens galeria/imagens ação entrega de comida/foto-galeria-entrega-alimentos8.webp"
+import foto9entrega from "../assets/imagens galeria/imagens ação entrega de comida/foto-galeria-entrega-alimentos9.webp"
+import foto10entrega from "../assets/imagens galeria/imagens ação entrega de comida/foto-galeria-entrega-alimentos10.webp"
+import foto11entrega from "../assets/imagens galeria/imagens ação entrega de comida/foto-galeria-entrega-alimentos11.webp"
+import foto12entrega from "../assets/imagens galeria/imagens ação entrega de comida/foto-galeria-entrega-alimentos12.webp"
+
+//imagens dependencias 
+import foto1dependencias from "../assets/imagens galeria/imagens dependencias/foto-galeria-dependencias1.webp"
+import foto2dependencias from "../assets/imagens galeria/imagens dependencias/foto-galeria-dependencias2.webp"
+import foto3dependencias from "../assets/imagens galeria/imagens dependencias/foto-galeria-dependencias3.webp"
+import foto4dependencias from "../assets/imagens galeria/imagens dependencias/foto-galeria-dependencias4.webp"
+import foto5dependencias from "../assets/imagens galeria/imagens dependencias/foto-galeria-dependencias5.webp"
 
 interface Imagem {
   url: string;
@@ -128,10 +135,31 @@ export const imagensGalery: Record<string, ImagemGalery> = {
         url: foto9aedes,
         descricao: "Campanha de conscientização contra o mosquito",
       },
-      {
-        url: foto10aedes,
-        descricao: "Pessoas eliminando criadouros do Aedes Aegypti",
-      },
     ],
   },
+  "dependencias" : {
+    titulo: "Dependências",
+    imagens: [ 
+      {
+        url: foto1dependencias,
+        descricao: "Foto dependência",
+      },
+      {
+        url: foto2dependencias,
+        descricao: "Foto dependência",
+      },
+      {
+        url: foto3dependencias,
+        descricao: "Foto dependência",
+      },
+      {
+        url: foto4dependencias,
+        descricao: "Foto dependência",
+      },
+      {
+        url: foto5dependencias,
+        descricao: "Foto dependência",
+      },
+    ]
+  }
 };

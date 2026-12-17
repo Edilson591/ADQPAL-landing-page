@@ -2,18 +2,21 @@ import { useState } from "react";
 import * as S from "./styles";
 
 interface PropsImageGalleryPage {
-  teste: { url: string; descricao: string }[];
+  imagemData: { url: string; descricao: string }[];
 }
 
-function ImageGalleryPage({ teste }: PropsImageGalleryPage) {
+function ImageGalleryPage({ imagemData }: PropsImageGalleryPage) {
   const [currentIndex, setCurrentIndex] = useState<number | null>(null);
-
+  const [visibleImages, setVisibleImages] = useState<number>(8);
+  const imagesinicial = imagemData.slice(0, visibleImages)
 
   const handleClose = () => setCurrentIndex(null);
 
   const handlePrev = () => {
     if (currentIndex !== null) {
-      setCurrentIndex((prev) => (prev === 0 ? teste.length - 1 : prev! - 1));
+      setCurrentIndex((prev) =>
+        prev === 0 ? imagesinicial.length - 1 : prev! - 1
+      );
     }
   };
   const handleOverlayClick = (e: React.MouseEvent) => {
@@ -24,14 +27,19 @@ function ImageGalleryPage({ teste }: PropsImageGalleryPage) {
 
   const handleNext = () => {
     if (currentIndex !== null) {
-      setCurrentIndex((prev) => (prev === teste.length - 1 ? 0 : prev! + 1));
+      setCurrentIndex((prev) =>
+        prev === imagesinicial.length - 1 ? 0 : prev! + 1
+      );
     }
+  };
+  const handleMoreImage = () => {
+    setVisibleImages((prev) => Math.min(prev + 10, imagemData.length));
   };
 
   return (
     <S.PageContainer>
       <S.GalleryContainer>
-        {teste.map((src, index) => (
+        {imagesinicial.map((src, index) => (
           <S.Thumbnail
             key={index}
             src={src.url || ""}
@@ -41,13 +49,21 @@ function ImageGalleryPage({ teste }: PropsImageGalleryPage) {
         ))}
       </S.GalleryContainer>
 
-      <S.ModalOverlay isVisible={currentIndex !== null} onClick={handleOverlayClick}>
-          <S.CloseButton onClick={handleClose}>&times;</S.CloseButton>
+      {visibleImages < imagemData.length && (
+        <S.ContainerButton>
+          <S.ButtonMore onClick={handleMoreImage}>Veja mais</S.ButtonMore>
+        </S.ContainerButton>
+      )}
+      <S.ModalOverlay
+        $isVisible={currentIndex !== null}
+        onClick={handleOverlayClick}
+      >
+        <S.CloseButton onClick={handleClose}>&times;</S.CloseButton>
         <S.ModalContent>
           {currentIndex !== null && (
             <>
               <S.Image
-                src={teste[currentIndex].url}
+                src={imagemData[currentIndex].url}
                 alt={`Imagem ${currentIndex}`}
               />
               <S.PrevButton onClick={handlePrev}>&lt;</S.PrevButton>

@@ -13,8 +13,17 @@ import fotoMastologista from "../assets/imagens serviços/foto-services-mastolog
 import fotoLaboratorio from "../assets/imagens serviços/foto-services-laboratorial.webp"
 import fotoUltrasson from "../assets/imagens serviços/foto-services-ultrasson.webp"
 import fotoEletro from "../assets/imagens serviços/foto-services-eletro.webp"
-import fotoAudiometria from "../assets/imagens serviços/foto-services-audiometria.jpg"
+import fotoAudiometria from "../assets/imagens serviços/foto-services-audiometria.webp"
+import fotoMapaAndHolter from "../assets/imagens serviços/foto-services-holter-mapa.webp"
+import fotoEspirometria from "../assets/imagens serviços/foto-services-espirometria.webp"
+import fotoPreNatal from "../assets/imagens serviços/foto-services-pre-natal.webp"
 
+//imagens Ações e Campanhas 
+import fotoDoacaoSolidaria from "../assets/imagens serviços/foto-sevices-doacao-solidaria.webp"
+import fotoReunião from "../assets/imagens serviços/foto-services-reunioes-socioeducativa.webp"
+import fotoConcurso from "../assets/imagens serviços/foto-services-concursos.webp"
+import fotoLaborterapicas from "../assets/imagens serviços/foto-services-oficinas-laborterápicas.webp"
+import fotoPaletrasEducativas from "../assets/imagens serviços/foto-services-palestra.webp"
 
 interface CardsServices {
   imagem?: string;
@@ -50,7 +59,7 @@ export const cardsAtendimentoData:CardsServices[] = [
   },
   {
     imagem: fotoAssitenteSocial,
-    titulo: "Ajuda Social",
+    titulo: "Serviço Social",
     height: "auto",
     paddingCard: "8px",
   },
@@ -100,30 +109,24 @@ export const cardsExamesData: CardsServices[] = [
     height: "auto",
     paddingCard: "8px",
   },
-  // {
-  //   // imagem: fotoMapa, 
-  //   titulo: "MAPA 24h",
-  //   height: "auto",
-  //   paddingCard: "8px",
-  // },
-  // {
-  //   // imagem: fotoEspirometria, 
-  //   titulo: "Espirometria",
-  //   height: "auto",
-  //   paddingCard: "8px",
-  // },
-  // {
-  //   // imagem: fotoHolter, 
-  //   titulo: "Holter 24h",
-  //   height: "auto",
-  //   paddingCard: "8px",
-  // },
-  // {
-  //   // imagem: fotoPreNatal, 
-  //   titulo: "Pré-Natal",
-  //   height: "auto",
-  //   paddingCard: "8px",
-  // },
+  {
+    imagem: fotoMapaAndHolter, 
+    titulo: "Mapa e Holder",
+    height: "auto",
+    paddingCard: "8px",
+  },
+  {
+    imagem: fotoEspirometria, 
+    titulo: "Espirometria",
+    height: "auto",
+    paddingCard: "8px",
+  },
+  {
+    imagem: fotoPreNatal, 
+    titulo: "Pre-Natal",
+    height: "auto",
+    paddingCard: "8px",
+  },
   {
     imagem: fotoAudiometria, 
     titulo: "Audiometria",
@@ -131,5 +134,38 @@ export const cardsExamesData: CardsServices[] = [
     paddingCard: "8px",
   },
 ];
+
+export const cardsAcaoECampanhas: CardsServices[] = [
+  {
+    imagem: fotoDoacaoSolidaria, 
+    titulo: "Doação Solidária",
+    height: "auto",
+    paddingCard: "8px",
+  },
+  {
+    imagem: fotoReunião, 
+    titulo: "Reuniões Sociais",
+    height: "auto",
+    paddingCard: "8px",
+  },
+  {
+    imagem: fotoLaborterapicas, 
+    titulo: "Terapias em grupo",
+    height: "auto",
+    paddingCard: "8px",
+  },
+  {
+    imagem: fotoPaletrasEducativas, 
+    titulo: "Paletras Educativas",
+    height: "auto",
+    paddingCard: "8px",
+  },
+  {
+    imagem: fotoConcurso, 
+    titulo: "Concurso Criativo",
+    height: "auto",
+    paddingCard: "8px",
+  },
+]
 
 

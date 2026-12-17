@@ -32,10 +32,10 @@ export const GlobalStyle = createGlobalStyle`
 }
 
 body {
-  /* background:${({theme}) => theme.colors.background}; */
-  background: url(${imagemBackground})no-repeat center center; 
+  background:${({theme}) => theme.colors.background};
+  /* background: url(${imagemBackground})no-repeat center center;  */
   background-size: cover; 
-  font-family: ${(props) => props.theme.fonts.body};
+  font-family: ${(props) => props.theme.fonts};
   p {
     color: ${({theme}) => theme.colors.textDescription} ;
   }

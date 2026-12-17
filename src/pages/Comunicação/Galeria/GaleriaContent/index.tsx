@@ -28,7 +28,7 @@ function GaleriaContent() {
       <SectionHeaders title={conteudoAtual.titulo} />
       <Container>
         <S.SectionContentImage>
-        <ImageGalleryPage teste={conteudoAtual.imagens}/>
+        <ImageGalleryPage imagemData={conteudoAtual.imagens}/>
         </S.SectionContentImage>
       </Container>
     </MainContainer>

@@ -9,8 +9,8 @@ function PageGaleria() {
   return (
     <MainContainer>
       <SectionHeaders
-        title="Galeria de Eventos"
-        subtitle="Conheça nosso eventos por dentro"
+        title="Galeria de Fotos"
+        subtitle="Descubra os bastidores dos nossos eventos e instalações"
       />
       <Container>
         <SectionCardHover tiposCard="galeria"/>

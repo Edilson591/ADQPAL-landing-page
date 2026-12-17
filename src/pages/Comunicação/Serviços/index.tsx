@@ -2,7 +2,7 @@ import Cards from "../../../components/Cards";
 import MainContainer from "../../../sections/MainContainer";
 import SectionHeaders from "../../../sections/MainHeader";
 import * as S from "./styles";
-import { cardsAtendimentoData } from "../../../data/serviceData";
+import { cardsAcaoECampanhas, cardsAtendimentoData } from "../../../data/serviceData";
 import { cardsExamesData } from "../../../data/serviceData";
 import { Container } from "../../../styles";
 
@@ -63,7 +63,7 @@ function PageServices() {
               Ações e Campanhas
             </S.SectionTitle>
             <S.ExamesList aria-labelledby="atendimentos-section" role="list">
-              {cardsAtendimentoData.map((card, index) => (
+              {cardsAcaoECampanhas.map((card, index) => (
                 <li
                   key={index}
                   role="listitem"

@@ -37,7 +37,7 @@ export const especialidadesProgramasData: PlanoSaude[] = [
   {
     title: "Contato",
     items: [
-      "A Agibnem Benefícios LTDA é responsável por disponibilizar a plataforma de benefícios, incluindo aplicativo para acesso a serviços de saúde.",
+      "A Agibem Benefícios LTDA é responsável por disponibilizar a plataforma de benefícios, incluindo aplicativo para acesso a serviços de saúde.",
       "A plataforma permite fácil acesso a todos os programas de saúde disponíveis no plano.",
     ],
     links: "sdfgdf"

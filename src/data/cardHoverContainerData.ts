@@ -1,6 +1,7 @@
 import fotoPAF from "../assets/imagens backgroundSections/foto-programa-PAF.webp";
-import fotoGaleriaAeds from "../assets/imagens backgroundSections/20151223_090937.jpg";
-import fotoFazerOBem from "../assets/imagens backgroundSections/DSC_8597.webp";
+import fotoGaleriaAeds from "../assets/imagens backgroundSections/foto-galeria-Aedes.webp";
+import fotoFazerOBem from "../assets/imagens backgroundSections/foto-galeria-fazerOBem.webp";
+import fotoDependencias from "../assets/imagens backgroundSections/foto-galeria-dependencias.webp"
 
 export interface HoverCard {
   id: number;
@@ -40,6 +41,15 @@ export const cardGaleria: HoverCard[] = [
     description:
       "Explore todas as fotos do nosso evento sobre o doação de marmita",
     link: "/comunicacao/galeria-de-fotos/fazer-o-bem",
+    nameButton:"Mais Fotos"
+  },
+  {
+    id: 3,
+    image: fotoDependencias,
+    title: "Conheça nossas dependências",
+    description:
+      "Explore todas as fotos da nossa sede ADQPAL",
+    link: "/comunicacao/galeria-de-fotos/dependencias",
     nameButton:"Mais Fotos"
   },
 ];

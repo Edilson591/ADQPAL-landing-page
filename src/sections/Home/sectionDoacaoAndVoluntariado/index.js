@@ -1,0 +1,9 @@
+import { jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
+import * as S from "./styles";
+import photoDoacao from "../../../assets/imagens backgroundSections/foto-section-doacao.webp";
+import SectionHeaders from "../../MainHeader";
+import ButtonLink from "../../../components/Button";
+function SectionDoacaoAndVoluntario() {
+    return (_jsx(S.SectionDoacaoAndVoluntario, { children: _jsxs(S.ContainerDoacaoandVoluntario, { children: [_jsx(SectionHeaders, { title: "Transforme Vidas com Sua Generosidade e Dedica\u00E7\u00E3o", subtitle: "Descubra como voc\u00EA pode fazer a diferen\u00E7a, seja doando ou voluntariando seu tempo e talento!" }), _jsxs(S.SectionContent, { className: "section-doacao-voluntario__content", children: [_jsx("img", { className: "section-doacao-voluntario__content-image", src: photoDoacao, alt: "Imagem representativa sobre a doa\u00E7\u00E3o, mostrando a\u00E7\u00F5es da associa\u00E7\u00E3o ADQPAL" }), _jsxs("div", { className: "section-doacao-voluntario__content-description", children: [_jsx("h3", { className: "section-doacao-voluntario__content-description-title", children: "Conhe\u00E7a Nossa Miss\u00E3o e Fa\u00E7a Parte Desta Transforma\u00E7\u00E3o" }), _jsx("p", { className: "section-doacao-voluntario__content-description-text", children: "Cada sorriso que voc\u00EA v\u00EA nesta imagem representa uma vida transformada. Por meio de nossas a\u00E7\u00F5es, j\u00E1 levamos esperan\u00E7a, cuidado e apoio a milhares de pessoas. Mas ainda h\u00E1 muito a ser feito. Com a sua ajuda, podemos alcan\u00E7ar ainda mais vidas. Junte-se a n\u00F3s nesta miss\u00E3o de amor e solidariedade." }), _jsx("div", { className: "section-doacao-voluntario__content-description-button", children: _jsx(ButtonLink, { className: "text-description", name: "Doe Agora e Tranforme Vidas!", "aria-label": "Doe Agora", href: "/institucional/doacao" }) })] })] })] }) }));
+}
+export default SectionDoacaoAndVoluntario;
