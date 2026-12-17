@@ -24,7 +24,11 @@ export function getSeo(pathname) {
         return null;
     const url = origin + page.path;
     const graph = [
-        { "@type": "Organization", "@id": `${origin}/#organization`, name: "Associação dos Dependentes Químicos e Portadores de Doenças Psiquiátricas de São Miguel dos Campos", alternateName: "ADQPAL", url: `${origin}/`, telephone: "+55 82 99163-6096", email: "associacaoadpaloficial@gmail.com", address: { "@type": "PostalAddress", streetAddress: "Praça Dr José Inácio, 173", addressLocality: "São Miguel dos Campos", addressRegion: "AL", addressCountry: "BR" } },
+        {
+            "@type": "Organization", "@id": `${origin}/#organization`, name: "Associação dos Dependentes Químicos e Portadores de Doenças Psiquiátricas de São Miguel dos Campos", alternateName: "ADQPAL", url: `${origin}/`, sameAs: [
+                "https://instagram.com/adqpa.lsmc"
+            ], telephone: "+55 82 99163-6096", email: "associacaoadpaloficial@gmail.com", address: { "@type": "PostalAddress", streetAddress: "Praça Dr José Inácio, 173", addressLocality: "São Miguel dos Campos", addressRegion: "AL", addressCountry: "BR" }
+        },
         { "@type": "WebSite", "@id": `${origin}/#website`, url: `${origin}/`, name: "ADQPAL", publisher: { "@id": `${origin}/#organization` }, inLanguage: "pt-BR" },
         { "@type": "WebPage", "@id": `${url}#webpage`, url, name: page.title, description: page.description, isPartOf: { "@id": `${origin}/#website` }, about: { "@id": `${origin}/#organization` }, inLanguage: "pt-BR" },
     ];
