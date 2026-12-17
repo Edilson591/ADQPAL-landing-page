@@ -19,12 +19,25 @@ const pages: Record<string, { path: string; title: string; description: string; 
   "/comunicacao/galeria-de-fotos/dependencias": { path: "/comunicacao/galeria-de-fotos/dependencias", title: "Dependências | Galeria ADQPAL", description: "Veja fotos das dependências da ADQPAL em São Miguel dos Campos." },
 };
 
+export function getSeo(pathname: string) {
+    const key = pathname.replace(/\/+$/, "").toLowerCase() || "/";
+    const page = pages[key];
+    if (!page) return null;
+    const url = origin + page.path;
+    const graph: object[] = [
+      { "@type": "Organization", "@id": `${origin}/#organization`, name: "Associação dos Dependentes Químicos e Portadores de Doenças Psiquiátricas de São Miguel dos Campos", alternateName: "ADQPAL", url: `${origin}/`, telephone: "+55 82 99163-6096", email: "associacaoadpaloficial@gmail.com", address: { "@type": "PostalAddress", streetAddress: "Praça Dr José Inácio, 173", addressLocality: "São Miguel dos Campos", addressRegion: "AL", addressCountry: "BR" } },
+      { "@type": "WebSite", "@id": `${origin}/#website`, url: `${origin}/`, name: "ADQPAL", publisher: { "@id": `${origin}/#organization` }, inLanguage: "pt-BR" },
+      { "@type": "WebPage", "@id": `${url}#webpage`, url, name: page.title, description: page.description, isPartOf: { "@id": `${origin}/#website` }, about: { "@id": `${origin}/#organization` }, inLanguage: "pt-BR" },
+    ];
+    if (page.service) graph.push({ "@type": "Service", name: page.title.replace(" | ADQPAL", ""), description: page.description, url, provider: { "@id": `${origin}/#organization` } });
+    return { ...page, url, jsonLd: { "@context": "https://schema.org", "@graph": graph } };
+}
+
 export default function Seo() {
   const { pathname } = useLocation();
 
   useEffect(() => {
-    const key = pathname.replace(/\/+$/, "").toLowerCase() || "/";
-    const page = pages[key];
+    const page = getSeo(pathname);
     document.title = page?.title || "Página não encontrada | ADQPAL";
     const description = document.querySelector<HTMLMetaElement>('meta[name="description"]');
     if (description) description.content = page?.description || "Página não encontrada no site da ADQPAL.";
@@ -38,22 +51,15 @@ export default function Seo() {
         canonical.rel = "canonical";
         document.head.appendChild(canonical);
       }
-      canonical.href = origin + page.path;
+      canonical.href = page.url;
     } else canonical?.remove();
 
     document.getElementById("seo-jsonld")?.remove();
     if (!page) return;
-    const url = origin + page.path;
-    const graph: object[] = [
-      { "@type": "Organization", "@id": `${origin}/#organization`, name: "Associação dos Dependentes Químicos e Portadores de Doenças Psiquiátricas de São Miguel dos Campos", alternateName: "ADQPAL", url: `${origin}/`, telephone: "+55 82 99163-6096", email: "associacaoadpaloficial@gmail.com", address: { "@type": "PostalAddress", streetAddress: "Praça Dr José Inácio, 173", addressLocality: "São Miguel dos Campos", addressRegion: "AL", addressCountry: "BR" } },
-      { "@type": "WebSite", "@id": `${origin}/#website`, url: `${origin}/`, name: "ADQPAL", publisher: { "@id": `${origin}/#organization` }, inLanguage: "pt-BR" },
-      { "@type": "WebPage", "@id": `${url}#webpage`, url, name: page.title, description: page.description, isPartOf: { "@id": `${origin}/#website` }, about: { "@id": `${origin}/#organization` }, inLanguage: "pt-BR" },
-    ];
-    if (page.service) graph.push({ "@type": "Service", name: page.title.replace(" | ADQPAL", ""), description: page.description, url, provider: { "@id": `${origin}/#organization` } });
     const script = document.createElement("script");
     script.id = "seo-jsonld";
     script.type = "application/ld+json";
-    script.textContent = JSON.stringify({ "@context": "https://schema.org", "@graph": graph });
+    script.textContent = JSON.stringify(page.jsonLd);
     document.head.appendChild(script);
     return () => { script.remove(); };
   }, [pathname]);
