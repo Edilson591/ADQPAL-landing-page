@@ -1,0 +1,22 @@
+# ADQPAL
+
+> A Associação dos Dependentes Químicos e Portadores de Doenças Psiquiátricas de São Miguel dos Campos é uma associação filantrópica que apoia pacientes e suas famílias.
+
+## Institucional
+
+- [Quem somos](https://adqpal.org/institucional/quemsomos): história e objetivos da associação.
+- [O que fazemos](https://adqpal.org/institucional/oquefazemos): atuação no tratamento e na prevenção da dependência química e de doenças psiquiátricas.
+- [Gestão e administração](https://adqpal.org/institucional/gestaoeadministracao): informações sobre a administração.
+- [Doações](https://adqpal.org/institucional/doacao): formas de apoiar a associação.
+
+## Serviços e programas
+
+- [Exames e serviços](https://adqpal.org/comunicacao/servicos): exames, atendimentos, ações e campanhas.
+- [Programas](https://adqpal.org/comunicacao/programas): programas apresentados pela associação.
+- [Plano de Assistência Familiar](https://adqpal.org/comunicacao/programas/PAF): informações sobre o PAF.
+
+## Transparência e contato
+
+- [Documentos institucionais](https://adqpal.org/transparencia/documentos-institucionais): estatuto e documentos da associação.
+- [Prestação de contas](https://adqpal.org/transparencia/prestacao-de-contas): informações financeiras.
+- [Contato](https://adqpal.org/#contact): telefone, e-mail e localização.

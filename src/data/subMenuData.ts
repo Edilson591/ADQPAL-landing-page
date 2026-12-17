@@ -13,10 +13,10 @@ export const subMenuData: MenuItem[] = [
     label: "Institucional",
     link: "",
     submenu: [
-      { label: "Quem Somos", link: "institucional/quemsomos" },
-      { label: "O que Fazemos", link: "institucional/oquefazemos" },
-      { label: "Gestão e Administração", link: "institucional/gestaoeadministracao" },
-      { label: "Seja um Doador", link: "institucional/doacao" },
+      { label: "Quem Somos", link: "/institucional/quemsomos" },
+      { label: "O que Fazemos", link: "/institucional/oquefazemos" },
+      { label: "Gestão e Administração", link: "/institucional/gestaoeadministracao" },
+      { label: "Seja um Doador", link: "/institucional/doacao" },
     ],
   },
   {
@@ -24,10 +24,10 @@ export const subMenuData: MenuItem[] = [
     label: "Transparência",
     link: "",
     submenu: [
-      { label: "Prestação de Contas", link: "transparencia/prestacao-de-contas" },
+      { label: "Prestação de Contas", link: "/transparencia/prestacao-de-contas" },
       {
         label: "Documentos Institucionais",
-        link: "transparencia/documentos-institucionais",
+        link: "/transparencia/documentos-institucionais",
       },
     ],
   },

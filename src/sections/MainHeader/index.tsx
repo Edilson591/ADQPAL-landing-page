@@ -1,5 +1,6 @@
 import * as S from "./styles";
 import imgSubBackground from "../../assets/foto-sub-background.png";
+import { useLocation } from "react-router-dom";
 
 interface propHeader {
   title?: string;
@@ -16,9 +17,10 @@ function SectionHeaders({
   paddingBottom,
   subBackground,
 }: propHeader) {
+  const { pathname } = useLocation();
   return (
     <S.SectionsHeader $paddingBottom={paddingBottom}>
-      <S.HeaderTitle>{title}</S.HeaderTitle>
+      <S.HeaderTitle as={pathname === "/" ? "h2" : "h1"}>{title}</S.HeaderTitle>
       {subtitle && <S.HeaderDescription>{subtitle}</S.HeaderDescription>}
       {subBackground && (
         <S.SubBackground>

@@ -3,4 +3,4 @@ Allow: /
 Disallow: /files/*.pdf
 
 
-Sitemap: https://https://adqpal.org/sitemap.xml
+Sitemap: https://adqpal.org/sitemap.xml

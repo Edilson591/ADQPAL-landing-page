@@ -59,10 +59,10 @@ function PageServices() {
             </S.ExamesList>
           </S.Section>
           <S.Section>
-            <S.SectionTitle id="atendimentos-section">
+            <S.SectionTitle id="campanhas-section">
               Ações e Campanhas
             </S.SectionTitle>
-            <S.ExamesList aria-labelledby="atendimentos-section" role="list">
+            <S.ExamesList aria-labelledby="campanhas-section" role="list">
               {cardsAcaoECampanhas.map((card, index) => (
                 <li
                   key={index}
