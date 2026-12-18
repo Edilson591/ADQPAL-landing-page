@@ -6,6 +6,7 @@ import {  GlobalStyle } from "./styles";
 import { ThemeProvider } from "styled-components";
 import { theme } from "./theme";
 import { ScrollProvider } from "./context/contextScroll/ScrollContext";
+import { registerWebMcp } from "./webmcp";
 
 const root = document.getElementById("root")!;
 const app = (
@@ -23,3 +24,5 @@ const app = (
 
 if (root.hasChildNodes()) hydrateRoot(root, app);
 else createRoot(root).render(app);
+
+registerWebMcp();
