@@ -10,6 +10,15 @@ type Tool = {
 };
 
 type ChromeContext = { registerTool: (tool: Tool) => Promise<unknown> | void };
+type LegacyContext = {
+  registerTool: (tool: {
+    name: string;
+    description: string;
+    inputSchema: Schema;
+    annotations: { readOnlyHint: boolean };
+    execute: () => Promise<{ content: { type: "text"; text: string }[] }>;
+  }) => Promise<unknown> | void;
+};
 type DraftManager = {
   registerTool: (tool: {
     name: string;
@@ -18,7 +27,7 @@ type DraftManager = {
   }) => Promise<unknown> | void;
 };
 
-// APIs experimentais: o Chrome e o rascunho W3C usam interfaces diferentes.
+// As versões experimentais da API usam interfaces diferentes.
 export function registerWebMcp() {
   const tool: Tool = {
     name: "consultar_paginas_institucionais",
@@ -51,12 +60,23 @@ export function registerWebMcp() {
   try {
     const manager = (window as Window & { toolManager?: DraftManager }).toolManager;
     const context = (document as Document & { modelContext?: ChromeContext }).modelContext;
+    const legacyContext = (navigator as Navigator & { modelContext?: LegacyContext }).modelContext;
     let registration: Promise<unknown> | void;
     if (typeof manager?.registerTool === "function") {
       const { name, execute, ...naturalLanguageProperties } = tool;
       registration = manager.registerTool({ name, execute, naturalLanguageProperties });
     } else if (typeof context?.registerTool === "function") {
       registration = context.registerTool(tool);
+    } else if (typeof legacyContext?.registerTool === "function") {
+      registration = legacyContext.registerTool({
+        name: tool.name,
+        description: tool.description,
+        inputSchema: tool.inputSchema,
+        annotations: tool.annotations,
+        execute: async () => ({
+          content: [{ type: "text", text: JSON.stringify(await tool.execute()) }],
+        }),
+      });
     } else {
       return;
     }

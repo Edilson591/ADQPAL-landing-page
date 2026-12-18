@@ -18,7 +18,7 @@ var __rest = (this && this.__rest) || function (s, e) {
         }
     return t;
 };
-// APIs experimentais: o Chrome e o rascunho W3C usam interfaces diferentes.
+// As versões experimentais da API usam interfaces diferentes.
 export function registerWebMcp() {
     const tool = {
         name: "consultar_paginas_institucionais",
@@ -53,6 +53,7 @@ export function registerWebMcp() {
     try {
         const manager = window.toolManager;
         const context = document.modelContext;
+        const legacyContext = navigator.modelContext;
         let registration;
         if (typeof (manager === null || manager === void 0 ? void 0 : manager.registerTool) === "function") {
             const { name, execute } = tool, naturalLanguageProperties = __rest(tool, ["name", "execute"]);
@@ -60,6 +61,19 @@ export function registerWebMcp() {
         }
         else if (typeof (context === null || context === void 0 ? void 0 : context.registerTool) === "function") {
             registration = context.registerTool(tool);
+        }
+        else if (typeof (legacyContext === null || legacyContext === void 0 ? void 0 : legacyContext.registerTool) === "function") {
+            registration = legacyContext.registerTool({
+                name: tool.name,
+                description: tool.description,
+                inputSchema: tool.inputSchema,
+                annotations: tool.annotations,
+                execute: () => __awaiter(this, void 0, void 0, function* () {
+                    return ({
+                        content: [{ type: "text", text: JSON.stringify(yield tool.execute()) }],
+                    });
+                }),
+            });
         }
         else {
             return;
