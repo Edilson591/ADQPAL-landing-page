@@ -7,9 +7,11 @@ import { GlobalStyle } from "./styles";
 import { ThemeProvider } from "styled-components";
 import { theme } from "./theme";
 import { ScrollProvider } from "./context/contextScroll/ScrollContext";
+import { registerWebMcp } from "./webmcp";
 const root = document.getElementById("root");
 const app = (_jsx(StrictMode, { children: _jsx(ScrollProvider, { children: _jsx(ThemeProvider, { theme: theme, children: _jsxs(BrowserRouter, { children: [_jsx(GlobalStyle, {}), _jsx(App, {})] }) }) }) }));
 if (root.hasChildNodes())
     hydrateRoot(root, app);
 else
     createRoot(root).render(app);
+registerWebMcp();
