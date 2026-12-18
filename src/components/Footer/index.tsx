@@ -103,9 +103,9 @@ function Footer() {
         </S.FooterGrid>
 
         <S.FooterNav aria-label="Links institucionais">
-          <Link to="/institucional/quemsomos">Quem Somos</Link>
-          <Link to="/contato">Contato</Link>
-          <Link to="/termos-de-uso">Termos de Uso</Link>
+          <Link to="/institucional/quemsomos/">Quem Somos</Link>
+          <Link to="/contato/">Contato</Link>
+          <Link to="/termos-de-uso/">Termos de Uso</Link>
         </S.FooterNav>
 
         <S.Copyright className="footer__copyright">
