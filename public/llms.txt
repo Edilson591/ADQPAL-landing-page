@@ -19,4 +19,4 @@
 
 - [Documentos institucionais](https://adqpal.org/transparencia/documentos-institucionais): estatuto e documentos da associação.
 - [Prestação de contas](https://adqpal.org/transparencia/prestacao-de-contas): informações financeiras.
-- [Contato](https://adqpal.org/#contact): telefone, e-mail e localização.
+- [Contato](https://adqpal.org/contato): telefone, e-mail e localização.
