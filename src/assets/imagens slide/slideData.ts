@@ -19,6 +19,12 @@ import ofertasSmall from "./ofertas-small.webp";
 import direitosLarge from "../imagens slide/direitos-large.webp";
 import direitosMedium from "../imagens slide/direitos-medium.webp";
 import direitosSmall from "../imagens slide/direitos-small.webp";
+import recessoLarge from "./recesso-fim-de-ano-large.webp";
+import recessoMedium from "./recesso-fim-de-ano-medium.webp";
+import recessoSmall from "./recesso-fim-de-ano-small.webp";
+import ultrassonografiaLarge from "./ultrassonografia-large.webp";
+import ultrassonografiaMedium from "./ultrassonografia-medium.webp";
+import ultrassonografiaSmall from "./ultrassonografia-small.webp";
 // import novembroAzul2026 from "../imagens slide/novembro-azul-2026.jpeg";
 
 interface SlidesData {
@@ -32,6 +38,22 @@ interface SlidesData {
 }
 
 export const slideData: SlidesData[] = [
+  {
+    id: 10,
+    title: "Recesso de fim de ano: atendimentos retornam em 4 de janeiro de 2027",
+    imageLarge: recessoLarge,
+    imagemMedium: recessoMedium,
+    imagemSmall: recessoSmall,
+    contain: true,
+  },
+  {
+    id: 11,
+    title: "Serviços de ultrassonografia",
+    imageLarge: ultrassonografiaLarge,
+    imagemMedium: ultrassonografiaMedium,
+    imagemSmall: ultrassonografiaSmall,
+    contain: true,
+  },
   {
     id: 9,
     title: "Direitos",
