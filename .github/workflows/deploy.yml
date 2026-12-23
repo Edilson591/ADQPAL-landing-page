@@ -39,12 +39,8 @@ jobs:
           PDF="dist/files/Estatuto ADQPAL Dez2024.pdf"
           if [ -f "$PDF" ] && [ "$(stat -c%s "$PDF")" -gt 25165824 ]; then
             sudo apt-get update -qq && sudo apt-get install -y -qq ghostscript
-            gs -dNOSAFER -sDEVICE=pdfwrite -dCompatibilityLevel=1.4 -dPDFSETTINGS=/printer -dNOPAUSE -dQUIET -dBATCH -sOutputFile="$PDF.tmp" "$PDF"
+            gs -dNOSAFER -dNumRenderingThreads=4 -sDEVICE=pdfwrite -dCompatibilityLevel=1.4 -dPDFSETTINGS=/ebook -dColorImageResolution=150 -dGrayImageResolution=150 -dMonoImageResolution=300 -dJPEGQ=80 -dNOPAUSE -dQUIET -dBATCH -sOutputFile="$PDF.tmp" "$PDF"
             mv "$PDF.tmp" "$PDF"
-            if [ "$(stat -c%s "$PDF")" -gt 25165824 ]; then
-              gs -dNOSAFER -sDEVICE=pdfwrite -dCompatibilityLevel=1.4 -dPDFSETTINGS=/ebook -dNOPAUSE -dQUIET -dBATCH -sOutputFile="$PDF.tmp" "$PDF"
-              mv "$PDF.tmp" "$PDF"
-            fi
             ls -lh "$PDF"
           fi
 
