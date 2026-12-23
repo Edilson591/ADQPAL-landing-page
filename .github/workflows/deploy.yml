@@ -1,5 +1,4 @@
-
-name: Deploy Portfolio - Hostinger
+name: Deploy para Cloudflare Pages
 
 on:
   push:
@@ -9,6 +8,7 @@ on:
 
 permissions:
   contents: read
+  deployments: write
 
 concurrency:
   group: deploy-production
@@ -34,16 +34,9 @@ jobs:
       - name: Build do projeto
         run: npm run build
 
-      - name: Deploy para Hostinger
-        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+      - name: Publicar no Cloudflare Pages
+        uses: cloudflare/wrangler-action@v3
         with:
-          server: ${{ secrets.FTP_SERVER }}
-          username: ${{ secrets.FTP_USERNAME }}
-          password: ${{ secrets.FTP_PASSWORD }}
-          protocol: ftps
-          port: 21
-          local-dir: ./dist/
-          server-dir: ./
-          dangerous-clean-slate: false
-          timeout: 120000
-          log-level: verbose
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy dist --project-name=adqpal-org
